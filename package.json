@@ -1,0 +1,19 @@
+{
+  "name": "json2ts-cli",
+  "version": "1.0.0",
+  "description": "A blazing fast CLI tool to convert JSON files into TypeScript interfaces.",
+  "main": "index.js",
+  "bin": {
+    "json2ts": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["json", "typescript", "cli", "converter", "developer-tools"],
+  "author": "MR_PRAYZ",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0"
+  }
+}
