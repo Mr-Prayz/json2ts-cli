@@ -1,0 +1,9 @@
+{
+  "id": 1,
+  "username": "johndoe",
+  "isActive": true,
+  "roles": ["admin", "user"],
+  "metadata": {
+    "lastLogin": "2023-10-25"
+  }
+}
